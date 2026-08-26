@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "ceiba"
+version = "1.0.0"
+name = "Ceiba"
+tagline = "Foliage cards, cross assembly, curve bending, procedural wind, and 3D foliage painting"
+maintainer = "infinition"
+
+type = "add-on"
+tags = ["Object", "Geometry Nodes", "Material", "Import-Export", "3D View"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+website = "https://github.com/infinition/ceiba"
